@@ -1,1 +1,38 @@
-# aslam-technical-reference-library.
+# Aslam Technical Reference Library
+
+A practical, continuously maintained reference library for software development, AI tools, APIs, app architecture, automation, and reusable engineering patterns.
+
+## Purpose
+
+This repository collects curated notes, links, implementation guidance, and original reusable examples from trusted open-source projects. It is designed to help identify the right tool quickly and apply it safely in real projects.
+
+## Repository map
+
+- `repositories/` — reviewed open-source projects, use cases, caveats, and official links.
+- `guides/` — setup, implementation, and troubleshooting guides.
+- `snippets/` — original reusable code examples with usage notes.
+- `project-mappings/` — references relevant to active projects.
+
+## First review set
+
+See [repositories/README.md](repositories/README.md) for the six starting projects:
+1. developer-roadmap
+2. system-design-primer
+3. public-apis
+4. NativeBase
+5. Chatwoot
+6. awesome
+
+## Working rules
+
+- Prefer official documentation and source code; record when a detail was checked.
+- Do not copy entire third-party repositories. Keep concise summaries, links, and original examples.
+- Check licenses before reusing code.
+- Never assume a public API is free or keyless; record authentication, rate limits, and pricing caveats.
+- Clearly flag deprecated, archived, or maintenance-mode projects.
+- Keep secrets, credentials, private data, and customer information out of this public repository.
+- Validate code examples before marking them tested.
+
+## Status
+
+Initial reference index. Detailed reviews and tested snippets will be added progressively.
