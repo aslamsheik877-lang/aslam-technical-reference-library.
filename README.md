@@ -35,4 +35,8 @@ See [repositories/README.md](repositories/README.md) for the six starting projec
 
 ## Status
 
-One detailed first-pass review is complete: [Developer Roadmap](repositories/developer-roadmap.md). Five source repositories remain queued for review. This is a living reference index, not a claim that all projects or code samples have been fully audited.
+Two structured first-pass reviews are complete:
+- [Developer Roadmap](repositories/developer-roadmap.md)
+- [System Design Primer](repositories/system-design-primer.md)
+
+Four source repositories remain queued for review. These are practical reference notes, not claims that all upstream code or every linked resource has been fully audited.
