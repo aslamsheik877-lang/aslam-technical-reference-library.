@@ -50,3 +50,30 @@ The repository contains the content behind roadmap.sh: community-driven, interac
 - Best practices: https://roadmap.sh/best-practices
 - Contribution guide: https://github.com/nilbuild/developer-roadmap/blob/master/contributing.md
 - License: https://github.com/nilbuild/developer-roadmap/blob/master/license
+
+## Deeper source inspection (2026-12-06)
+
+### Contribution and content rules
+- New roadmaps can be proposed through an issue using a textual roadmap or an interactive roadmap editor link.
+- For existing roadmaps, typo fixes are made in roadmap Markdown and submitted as a pull request; suggestions to add/remove nodes or change node titles should be opened as issues.
+- Topic copy is intentionally concise (roughly one paragraph), English-only, and limited to eight links per topic.
+- Resource links use typed prefixes such as `@official@`, `@opensource@`, `@article@`, `@course@`, `@podcast@`, `@video@`, and `@book@`.
+- Maintainers ask contributors to evaluate resources personally, avoid self-promotion, and prioritize relevant skills rather than adding every available technology.
+
+### Build / runtime implications
+- The contribution guide explicitly says this repository holds roadmap content only; there is no application to run for ordinary content contributions.
+- The package manifest is named `roadmap.sh`, marked `private: true`, uses ES modules, and declares TypeScript/tsx/Prettier development tooling.
+- The listed scripts format files and synchronize content between the repository and the roadmap database; sync commands require a GitHub sync secret. These are maintainer operations, not features to embed in our apps.
+- Sync scripts are orchestrated by GitHub Actions. The repo-to-database script processes Markdown files under a roadmap `content/` directory and maps typed resource prefixes.
+
+### Critical licensing restriction
+The upstream `license` file states that project text, images, and files are protected by copyright; personal use is allowed, but republication or reuse outside the repository is restricted without prior consent. Therefore this library stores summaries, factual notes, and links only. Do **not** copy roadmap topic text, images, or project files into our own apps, documentation, or public library.
+
+### Implementation decision
+Use roadmap.sh as a linked learning index and checklist only. Do not install it as an app dependency, run its database-sync scripts, or reproduce its roadmap content. For any implementation, write original code and consult separately licensed official documentation.
+
+### Additional source links
+- Package manifest: https://github.com/nilbuild/developer-roadmap/blob/master/package.json
+- Contribution guide: https://github.com/nilbuild/developer-roadmap/blob/master/contributing.md
+- Sync scripts guide: https://github.com/nilbuild/developer-roadmap/blob/master/scripts/readme.md
+- Upstream license: https://github.com/nilbuild/developer-roadmap/blob/master/license
