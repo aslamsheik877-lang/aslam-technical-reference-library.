@@ -15,4 +15,5 @@ This folder tracks useful upstream projects. These notes are orientation guides,
 
 - **Developer Roadmap:** README, package manifest, contribution guide, sync-script guide, and license reviewed on 2026-12-06. See [developer-roadmap.md](developer-roadmap.md). First-pass review complete; not a full code audit.
 - **System Design Primer:** English README, license, contribution guide, and selected Pastebin, Twitter, and AWS scaling exercises reviewed on 2026-12-06. See [system-design-primer.md](system-design-primer.md). Structured first-pass review complete; not a full audit of every topic or solution.
-- The remaining four projects are pending deeper review.
+- **Public APIs:** upstream README, contribution rules, license, selected category entries, and recent commit activity reviewed on 2026-12-06. See [public-apis.md](public-apis.md). Official pricing/limits were verified for Open-Meteo, OpenWeather, and NHTSA vPIC only; other providers require per-provider checks.
+- The remaining three projects are pending deeper review.
