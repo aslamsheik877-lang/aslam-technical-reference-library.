@@ -35,4 +35,4 @@ See [repositories/README.md](repositories/README.md) for the six starting projec
 
 ## Status
 
-Initial reference index. Detailed reviews and tested snippets will be added progressively.
+One detailed first-pass review is complete: [Developer Roadmap](repositories/developer-roadmap.md). Five source repositories remain queued for review. This is a living reference index, not a claim that all projects or code samples have been fully audited.
