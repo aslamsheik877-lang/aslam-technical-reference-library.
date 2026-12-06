@@ -4,7 +4,7 @@ This folder tracks useful upstream projects. These notes are orientation guides,
 
 | Project | Upstream | Main use |
 |---|---|---|
-| Developer Roadmap | https://github.com/kamranahmedse/developer-roadmap | Learning paths and skill maps |
+| Developer Roadmap | https://github.com/nilbuild/developer-roadmap | Learning paths and skill maps |
 | System Design Primer | https://github.com/donnemartin/system-design-primer | Architecture and system-design fundamentals |
 | Public APIs | https://github.com/public-apis/public-apis | Discovering public APIs |
 | NativeBase | https://github.com/GeekyAnts/NativeBase | React Native UI components; maintenance/deprecation caveat |
@@ -13,4 +13,5 @@ This folder tracks useful upstream projects. These notes are orientation guides,
 
 ## Review status
 
-These are first-pass descriptions. Each project gets a dedicated note as it is checked in more depth. Do not treat this index as a complete code audit.
+- **Developer Roadmap:** README, package manifest, contribution guide, sync-script guide, and license reviewed on 2026-12-06. See [developer-roadmap.md](developer-roadmap.md). First-pass review complete; not a full code audit.
+- The remaining five projects are pending deeper review.
