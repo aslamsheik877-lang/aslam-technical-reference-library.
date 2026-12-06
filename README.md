@@ -35,8 +35,9 @@ See [repositories/README.md](repositories/README.md) for the six starting projec
 
 ## Status
 
-Two structured first-pass reviews are complete:
+Three structured first-pass reviews are complete:
 - [Developer Roadmap](repositories/developer-roadmap.md)
 - [System Design Primer](repositories/system-design-primer.md)
+- [Public APIs](repositories/public-apis.md)
 
-Four source repositories remain queued for review. These are practical reference notes, not claims that all upstream code or every linked resource has been fully audited.
+Three source repositories remain queued for review. These are practical reference notes, not claims that all upstream code or every linked resource has been fully audited.
