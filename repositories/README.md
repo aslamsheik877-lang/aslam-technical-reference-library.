@@ -22,3 +22,7 @@ This folder tracks useful upstream projects. These notes are orientation guides,
 - [Professional Software Delivery & Handover Master Prompt](../guides/professional-software-delivery-handover-master-prompt.txt) — reusable standard for preparing complete, documented, tested software handovers.
 
 - The remaining three projects are pending deeper review.
+
+## Reverse engineering toolkit
+
+A separate curated toolkit has been added under [reverse-engineering/](../reverse-engineering/README.md), including Windows, Android, website, API/network analysis, and a universal workflow. These are reference notes; verify each tool's current release, licence, and system requirements before installation.
