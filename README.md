@@ -12,10 +12,15 @@ This repository collects curated notes, links, implementation guidance, and orig
 - `guides/` — setup, implementation, troubleshooting, and reusable professional delivery prompts.
 - `snippets/` — original reusable code examples with usage notes.
 - `project-mappings/` — references relevant to active projects.
+- `reverse-engineering/` — permission-first toolkit and workflows for Android, websites, Windows desktop software, and authorized API analysis.
 
 ## Reusable software delivery standard
 
 - [Professional Software Delivery & Handover Master Prompt](guides/professional-software-delivery-handover-master-prompt.txt) — reusable instructions and checklist for production builds, source-code handover, Excel/data automation, security, testing, documentation, deployment, support, ownership, and commercial handover.
+
+## Reverse engineering toolkit
+
+- [Reverse Engineering Toolkit](reverse-engineering/README.md) — curated tools, safe workflows, and platform-specific guides. Windows analysis notes are ready for the laptop lab planned for next month.
 
 ## First review set
 
