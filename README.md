@@ -9,9 +9,13 @@ This repository collects curated notes, links, implementation guidance, and orig
 ## Repository map
 
 - `repositories/` — reviewed open-source projects, use cases, caveats, and official links.
-- `guides/` — setup, implementation, and troubleshooting guides.
+- `guides/` — setup, implementation, troubleshooting, and reusable professional delivery prompts.
 - `snippets/` — original reusable code examples with usage notes.
 - `project-mappings/` — references relevant to active projects.
+
+## Reusable software delivery standard
+
+- [Professional Software Delivery & Handover Master Prompt](guides/professional-software-delivery-handover-master-prompt.txt) — reusable instructions and checklist for production builds, source-code handover, Excel/data automation, security, testing, documentation, deployment, support, ownership, and commercial handover.
 
 ## First review set
 
